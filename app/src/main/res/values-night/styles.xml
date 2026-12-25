@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.DailyDose" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111B17</item>
+        <item name="android:colorAccent">#92DABC</item>
+    </style>
+</resources>
